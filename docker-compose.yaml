@@ -1,0 +1,37 @@
+services:
+  # PostgreSQL Database
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: myappdbuser
+      POSTGRES_PASSWORD: myappdbpass
+      POSTGRES_DB: myappdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # Django Backend (API)
+  backend:
+    build: ./backend
+    command: sh /app/docker_entrypoint.sh
+    volumes:
+      - ./backend:/app
+      - backend-storage:/app/storage
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://myappdbuser:myappdbpass@db:5432/myappdb
+    depends_on:
+      - db
+
+  # React Frontend (Vite)
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    restart: always
+
+volumes:
+  postgres_data:
+  backend-storage:

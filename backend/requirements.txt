@@ -1,0 +1,7 @@
+Django
+dj-database-url==2.3.0
+psycopg==3.2.6 
+djangorestframework
+django-cors-headers
+drf-spectacular
+djangorestframework-simplejwt

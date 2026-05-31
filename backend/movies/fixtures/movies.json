@@ -1,0 +1,325 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$WlyJ8jNhXF9c5FVZeh6XbH$gZYTbhvoQfzSToTGZ0xKKYRpEvitjHfRLrgKJEpZJ/0=",
+      "username": "admin",
+      "is_superuser": true,
+      "is_staff": true,
+      "is_active": true,
+      "email": "[admin@example.com](mailto:admin@example.com)",
+      "date_joined": "2024-01-01T00:00:00",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$Xa9Zm8YpljLUbks6ZHIbHj$hpfio4uGBSPCc7HSeiaKPtL88Nai78cmG6A4rBCL0fE=",
+      "username": "bob",
+      "is_superuser": false,
+      "is_staff": false,
+      "is_active": true,
+      "email": "[bob@example.com](mailto:bob@example.com)",
+      "date_joined": "2024-01-02T00:00:00",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$NwIlAvc1eUpzvhNj7crLu2$LaZXbbVcSFIVq3/DFtZ2zFtmiCa57RlVUq/C3QX99pY=",
+      "username": "alice",
+      "is_superuser": false,
+      "is_staff": false,
+      "is_active": true,
+      "email": "[alice@example.com](mailto:alice@example.com)",
+      "date_joined": "2024-01-03T00:00:00",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 1,
+    "fields": {
+      "name": "Science Fiction"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 2,
+    "fields": {
+      "name": "Action"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 3,
+    "fields": {
+      "name": "Drama"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 4,
+    "fields": {
+      "name": "Adventure"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 5,
+    "fields": {
+      "name": "Thriller"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 6,
+    "fields": {
+      "name": "Fantasy"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 1,
+    "fields": {
+      "title": "Inception",
+      "director": "Christopher Nolan",
+      "released_year": "2010",
+      "summary": "Dream infiltration.",
+      "duration": "02:28:00",
+      "genre": 1,
+      "image": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 2,
+    "fields": {
+      "title": "The Dark Knight",
+      "director": "Christopher Nolan",
+      "released_year": "2008",
+      "summary": "Batman vs Joker.",
+      "duration": "02:32:00",
+      "genre": 2,
+      "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 3,
+    "fields": {
+      "title": "Interstellar",
+      "director": "Christopher Nolan",
+      "released_year": "2014",
+      "summary": "Journey through space.",
+      "duration": "02:49:00",
+      "genre": 1,
+      "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 4,
+    "fields": {
+      "title": "Gladiator",
+      "director": "Ridley Scott",
+      "released_year": "2000",
+      "summary": "Roman revenge.",
+      "duration": "02:35:00",
+      "genre": 4,
+      "image": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 5,
+    "fields": {
+      "title": "Parasite",
+      "director": "Bong Joon-ho",
+      "released_year": "2019",
+      "summary": "Class satire.",
+      "duration": "02:12:00",
+      "genre": 3,
+      "image": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 6,
+    "fields": {
+      "title": "The Matrix",
+      "director": "Wachowski Sisters",
+      "released_year": "1999",
+      "summary": "Reality simulation.",
+      "duration": "02:16:00",
+      "genre": 1,
+      "image": "https://m.media-amazon.com/images/I/91tyXRKh8nL._AC_UF894,1000_QL80_.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 7,
+    "fields": {
+      "title": "Avengers Endgame",
+      "director": "Russo Brothers",
+      "released_year": "2019",
+      "summary": "Final Marvel battle.",
+      "duration": "03:01:00",
+      "genre": 2,
+      "image": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 8,
+    "fields": {
+      "title": "Titanic",
+      "director": "James Cameron",
+      "released_year": "1997",
+      "summary": "Love on doomed ship.",
+      "duration": "03:14:00",
+      "genre": 3,
+      "image": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 9,
+    "fields": {
+      "title": "Lord of the Rings",
+      "director": "Peter Jackson",
+      "released_year": "2001",
+      "summary": "Epic fantasy journey.",
+      "duration": "02:58:00",
+      "genre": 6,
+      "image": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 10,
+    "fields": {
+      "title": "Mad Max Fury Road",
+      "director": "George Miller",
+      "released_year": "2015",
+      "summary": "Post-apocalyptic chase.",
+      "duration": "02:00:00",
+      "genre": 2,
+      "image": "https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 11,
+    "fields": {
+      "title": "Dune",
+      "director": "Denis Villeneuve",
+      "released_year": "2021",
+      "summary": "Desert planet war.",
+      "duration": "02:35:00",
+      "genre": 1,
+      "image": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 12,
+    "fields": {
+      "title": "Joker",
+      "director": "Todd Phillips",
+      "released_year": "2019",
+      "summary": "Origin of Joker.",
+      "duration": "02:02:00",
+      "genre": 5,
+      "image": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 1,
+    "fields": {
+      "user": 2,
+      "movie": 1,
+      "isfavorite": true,
+      "rating": 5
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "movie": 2,
+      "isfavorite": false,
+      "rating": 4
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 3,
+    "fields": {
+      "user": 2,
+      "movie": 3,
+      "isfavorite": true,
+      "rating": 5
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 4,
+    "fields": {
+      "user": 2,
+      "movie": 4,
+      "isfavorite": false,
+      "rating": 4
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 5,
+    "fields": {
+      "user": 3,
+      "movie": 1,
+      "isfavorite": false,
+      "rating": 4
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 6,
+    "fields": {
+      "user": 3,
+      "movie": 5,
+      "isfavorite": true,
+      "rating": 5
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 7,
+    "fields": {
+      "user": 3,
+      "movie": 6,
+      "isfavorite": true,
+      "rating": 5
+    }
+  },
+  {
+    "model": "movies.review",
+    "pk": 8,
+    "fields": {
+      "user": 3,
+      "movie": 7,
+      "isfavorite": false,
+      "rating": 4
+    }
+  }
+]
